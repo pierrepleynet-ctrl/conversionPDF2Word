@@ -1,13 +1,7 @@
 # CLAUDE.md - ConversionPDFversWord
 
-Ce fichier complète les directives globales de `../CLAUDE.md`.
+Conversion par lot de PDF en Word avec `pdf2docx`.
 
-## Projet
-
-**ConversionPDFversWord** - Outil de conversion de fichiers PDF vers Word.
-
-## Points d'attention
-
-- Respecter la mise en forme originale du PDF
-- Gérer les images et tableaux correctement
-- Tester avec différents types de PDF (texte, images, mixte)
+- Installation : `pip install -r requirements.txt`
+- Exécution : `python convert_pdf.py` convertit chaque PDF de `input_PDF/` en `.docx` dans `output_word/`.
+- Choix de la solution : `specs/Comparatif_Solutions_PDF_Word.md`.
